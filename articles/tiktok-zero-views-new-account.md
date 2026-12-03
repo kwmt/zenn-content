@@ -3,7 +3,8 @@ title: "作ったばかりの TikTok アカウントで、10本すべてが再�
 emoji: "📉"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["TikTok", "ショート動画", "SNS運用", "マーケティング"]
-published: false
+published: true
+published_at: 2026-12-03 10:00
 ---
 
 # はじめに
